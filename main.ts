@@ -1,6 +1,7 @@
 // prod-excuse-entry: the program behind the entry for
 // "The Excuse You Blurt Out After Wiping Production".
-// It writes a single excuse, 1-140 characters, to entry.txt.
+// It writes one excuse, 1-140 characters, to entry.txt —
+// the line a developer blurts out the second prod is gone.
 // Local check: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 import { mkdirSync, writeFileSync } from "node:fs";
 
